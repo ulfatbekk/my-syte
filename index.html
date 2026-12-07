@@ -675,7 +675,7 @@
       <section class="qr-section" aria-label="QR kod">
         <span class="qr-label">Sahifani ulashish</span>
         <div class="qr-wrapper">
-          <div id="qrcode" aria-hidden="true"></div>
+          <img src="qrcod_kptN.png" alt="QR kod" style="width: 140px; height: 140px; border-radius: 8px;">
           <span class="qr-text">Skenerlang — barcha havolalar</span>
         </div>
       </section>
@@ -732,7 +732,7 @@
           // Fallback: use a QR code API
           const img = document.createElement('img');
           img.src = `https://api.qrserver.com/v1/create-qr-code/?size=${QR_SIZE}x${QR_SIZE}&data=${encodeURIComponent(PAGE_URL)}&color=0a0a0a&bgcolor=ffffff&qzone=1&format=png`;
-          img.alt = 'qrcod_kptN.png';
+          img.alt = 'QR kod - sahifa havolasi';
           img.width = QR_SIZE;
           img.height = QR_SIZE;
           img.style.borderRadius = '8px';
